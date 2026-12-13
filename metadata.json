@@ -1,0 +1,6 @@
+{
+  "name": "OdontoPrime — Odontologia Especializada",
+  "description": "Landing page em estilo Glassmorphism para a clínica odontológica OdontoPrime, com agendamento inteligente via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

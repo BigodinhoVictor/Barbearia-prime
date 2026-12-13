@@ -1,0 +1,1386 @@
+<!doctype html>
+<html lang="pt-BR" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BARBEARIA PRIME — Hortolândia SP | Corte, Barba &amp; Estilo</title>
+    <meta
+      name="description"
+      content="✂️ Barbearia Prime 💈 — R. Adamastor Pirschner, 170 - Jardim Santa Clara do Lago 1, Hortolândia - SP, 13186-371. Nota 5,0 (11 avaliações no Google). Terça a Sábado 08:00 às 18:30. WhatsApp (19) 99262-9465."
+    />
+    <meta property="og:title" content="BARBEARIA PRIME — Jardim Santa Clara do Lago 1, Hortolândia - SP" />
+    <meta
+      property="og:description"
+      content="Nota 5,0 (11 avaliações no Google). Terça a Sábado das 08:00 às 18:30. Agende seu horário direto para o WhatsApp (19) 99262-9465."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/src/assets/images/barbearia_hero_gordim_1797191226904.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Playfair Display (Títulos Executivos) & Plus Jakarta Sans (Preços, Horários e Botões) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      window.handlePrimeImageError = function (img) {
+        img.onerror = null;
+        img.style.opacity = '0.12';
+      };
+    </script>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Playfair Display"', 'Georgia', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              prime: {
+                bg: '#09090B',
+                surface: '#141417',
+                gold: '#F59E0B',
+                amber: '#D97706',
+                bronze: '#92400E',
+                cream: '#FAFAF9',
+                muted: '#A1A1AA',
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: #09090b;
+        color: #fafaf9;
+        overflow-x: hidden;
+      }
+
+      h1,
+      h2,
+      .font-display {
+        font-family: 'Playfair Display', Georgia, serif;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Dark Glassmorphism Executivo */
+      .prime-glass {
+        background: rgba(24, 24, 27, 0.65);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(245, 158, 11, 0.2);
+        box-shadow: 0 22px 52px -18px rgba(0, 0, 0, 0.8);
+      }
+
+      .prime-glass-card {
+        transition:
+          transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+          border-color 0.2s ease,
+          background-color 0.2s ease;
+      }
+
+      .prime-glass-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(245, 158, 11, 0.45);
+        background: rgba(30, 30, 34, 0.78);
+      }
+
+      .header-scrolled {
+        background: rgba(9, 9, 11, 0.92);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(245, 158, 11, 0.22);
+      }
+
+      .btn-prime-gold {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        color: #09090b;
+        box-shadow: 0 12px 30px -10px rgba(245, 158, 11, 0.5);
+        transition:
+          transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 0.2s ease,
+          filter 0.2s ease;
+      }
+
+      .btn-prime-gold:hover {
+        transform: translateY(-1px);
+        filter: brightness(1.06);
+        box-shadow: 0 16px 36px -10px rgba(245, 158, 11, 0.65);
+      }
+
+      /* Formas orgânicas desfocadas de fundo (Dourado âmbar + Bronze quente) */
+      .prime-ambient-backdrop {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        overflow: hidden;
+      }
+
+      .prime-orb-amber {
+        position: absolute;
+        width: 660px;
+        height: 660px;
+        top: -220px;
+        right: -160px;
+        border-radius: 9999px;
+        background: radial-gradient(circle, rgba(217, 119, 6, 0.16) 0%, rgba(217, 119, 6, 0) 68%);
+        filter: blur(42px);
+      }
+
+      .prime-orb-bronze {
+        position: absolute;
+        width: 580px;
+        height: 580px;
+        bottom: -180px;
+        left: -140px;
+        border-radius: 9999px;
+        background: radial-gradient(circle, rgba(146, 64, 14, 0.22) 0%, rgba(146, 64, 14, 0) 70%);
+        filter: blur(48px);
+      }
+
+      /* Marquee de estilo suave */
+      @keyframes primeMarqueeScroll {
+        0% {
+          transform: translate3d(0, 0, 0);
+        }
+        100% {
+          transform: translate3d(-50%, 0, 0);
+        }
+      }
+
+      .prime-marquee-track {
+        display: flex;
+        width: max-content;
+        animation: primeMarqueeScroll 34s linear infinite;
+      }
+
+      .prime-marquee-track:hover {
+        animation-play-state: paused;
+      }
+
+      /* Gaveta Lateral Slide-Over */
+      .drawer-backdrop {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease;
+      }
+
+      .drawer-backdrop.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .drawer-panel {
+        transform: translateX(100%);
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .drawer-panel.open {
+        transform: translateX(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .prime-marquee-track {
+          animation: none;
+        }
+        #prime-preloader {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-[#09090B] text-[#FAFAF9] antialiased selection:bg-[#D97706] selection:text-[#09090B]">
+    <!-- 1. PRELOADER MINIMALISTA (1.2s) -->
+    <div
+      id="prime-preloader"
+      aria-hidden="true"
+      class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#09090B] px-6 transition-opacity duration-500"
+    >
+      <div class="flex flex-col items-center text-center">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl border border-amber-500/40 bg-zinc-900 shadow-2xl">
+          <svg class="h-7 w-7 text-[#F59E0B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="6" cy="6" r="3"></circle>
+            <circle cx="6" cy="18" r="3"></circle>
+            <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+            <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+            <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+          </svg>
+        </div>
+        <p class="mt-4 font-display text-2xl font-bold tracking-wider text-[#FAFAF9]">
+          BARBEARIA <span class="text-[#F59E0B]">PRIME</span>
+        </p>
+        <p class="mt-1 text-xs font-medium tracking-widest text-zinc-400">HORTOLÂNDIA · SP</p>
+        <div class="mt-6 h-[2px] w-44 overflow-hidden rounded-full bg-zinc-800">
+          <div id="prime-preloader-bar" class="h-full w-full origin-left scale-x-0 bg-gradient-to-r from-[#92400E] via-[#F59E0B] to-[#D97706]"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FUNDO ORGÂNICO DESFOCADO (ÂMBAR & BRONZE) -->
+    <div class="prime-ambient-backdrop" aria-hidden="true">
+      <div class="prime-orb-amber"></div>
+      <div class="prime-orb-bronze"></div>
+    </div>
+
+    <!-- TOP NAVIGATION BAR (CONTRATO ESTRITO DE 3 ZONAS) -->
+    <header
+      id="top-header"
+      class="sticky top-0 z-40 border-b border-amber-500/15 bg-[#09090B]/75 backdrop-blur-md transition-all duration-300"
+    >
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-8 px-4 py-3.5 sm:px-6 lg:px-8">
+        <!-- Zona 1: Emblema dourado/preto + Wordmark em 1 linha -->
+        <a
+          href="#hero"
+          class="flex items-center gap-3 whitespace-nowrap shrink-0 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F59E0B]"
+        >
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-amber-500/40 bg-zinc-900 text-[#F59E0B]">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="6" cy="6" r="3"></circle>
+              <circle cx="6" cy="18" r="3"></circle>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+              <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+            </svg>
+          </span>
+          <span class="font-display text-lg font-bold tracking-wide text-[#FAFAF9]">
+            ✂️ BARBEARIA <span class="text-[#F59E0B]">PRIME</span> 💈
+          </span>
+        </a>
+
+        <!-- Zona 2: 4 links concisos em linha única -->
+        <nav class="hidden items-center gap-7 md:flex" aria-label="Navegação Principal">
+          <a
+            href="#servicos"
+            class="whitespace-nowrap shrink-0 text-sm font-medium text-zinc-300 transition-colors hover:text-[#F59E0B]"
+          >
+            Serviços
+          </a>
+          <a
+            href="#avaliacoes"
+            class="whitespace-nowrap shrink-0 text-sm font-medium text-zinc-300 transition-colors hover:text-[#F59E0B]"
+          >
+            Avaliações
+          </a>
+          <a
+            href="#comodidades"
+            class="whitespace-nowrap shrink-0 text-sm font-medium text-zinc-300 transition-colors hover:text-[#F59E0B]"
+          >
+            Comodidades
+          </a>
+          <a
+            href="#localizacao"
+            class="whitespace-nowrap shrink-0 text-sm font-medium text-zinc-300 transition-colors hover:text-[#F59E0B]"
+          >
+            Localização
+          </a>
+        </nav>
+
+        <!-- Zona 3: 1 ação primária única -->
+        <div class="flex items-center shrink-0">
+          <button
+            type="button"
+            onclick="openBookingDrawer()"
+            class="btn-prime-gold whitespace-nowrap shrink-0 rounded-xl px-4 py-2.5 text-xs font-bold sm:px-5 sm:text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
+          >
+            Agendar (<span id="header-selected-count" class="tabular-nums">0</span>)
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10">
+      <!-- 2. HERO SECTION 100VH COM PARALLAX & ZOOM GSAP -->
+      <section
+        id="hero"
+        class="relative flex min-h-[calc(100vh-69px)] items-center overflow-hidden border-b border-amber-500/15"
+      >
+        <div class="absolute inset-0 z-0 overflow-hidden bg-zinc-950">
+          <img
+            id="hero-prime-bg"
+            src="/src/assets/images/barbearia_hero_gordim_1797191226904.jpg"
+            alt="Interior executivo da Barbearia Prime com cadeiras clássicas, espelhos iluminados e iluminação dourada"
+            referrerPolicy="no-referrer"
+            onerror="handlePrimeImageError(this)"
+            class="h-[115%] w-full object-cover object-center will-change-transform"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-[#09090B] via-[#09090B]/85 to-[#09090B]/35"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#09090B] via-transparent to-[#09090B]/55"></div>
+        </div>
+
+        <div class="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+          <div class="max-w-3xl">
+            <p class="hero-stagger text-xs font-semibold tracking-[0.18em] text-[#F59E0B] uppercase">
+              Jardim Santa Clara do Lago 1 · Hortolândia - SP
+            </p>
+
+            <h1
+              class="hero-stagger mt-4 font-display text-4xl font-bold leading-[1.08] tracking-tight text-[#FAFAF9] sm:text-5xl lg:text-[3.75rem]"
+              style="text-wrap: balance"
+            >
+              Precisão na navalha, estilo sob medida e uma experiência feita para você.
+            </h1>
+
+            <p class="hero-stagger mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+              Atendimento dedicado com visagismo masculino, toalha quente e acabamento minucioso em um espaço acolhedor para todos os clientes.
+            </p>
+
+            <!-- Prova Social Real & Horário Oficial (Zero-pill typography) -->
+            <div class="hero-stagger mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-zinc-300">
+              <span class="font-semibold text-[#F59E0B]">5,0 ★★★★★ (11 avaliações no Google)</span>
+              <span aria-hidden="true" class="text-zinc-600">·</span>
+              <span>Terça a Sábado: 08:00 às 18:30</span>
+              <span aria-hidden="true" class="text-zinc-600">·</span>
+              <span class="text-zinc-400">Domingo e Segunda: Fechado</span>
+            </div>
+
+            <div class="hero-stagger mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+              <a
+                href="#servicos"
+                class="btn-prime-gold whitespace-nowrap shrink-0 rounded-xl px-7 py-4 text-center text-sm font-bold"
+              >
+                Agendar Horário Agora
+              </a>
+              <a
+                href="#localizacao"
+                class="prime-glass whitespace-nowrap shrink-0 rounded-xl px-7 py-4 text-center text-sm font-semibold text-[#FAFAF9] transition-colors hover:border-amber-500/50 hover:text-[#F59E0B]"
+              >
+                Ver Localização
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE DE ESTILO -->
+      <div class="overflow-hidden border-b border-amber-500/20 bg-zinc-950/90 py-3.5 text-xs font-semibold tracking-wider text-zinc-300">
+        <div class="prime-marquee-track">
+          <div class="flex items-center gap-8 px-4">
+            <span class="text-[#F59E0B]">✂️ BARBEARIA PRIME 💈</span>
+            <span aria-hidden="true" class="text-zinc-600">·</span>
+            <span>5,0 ★★★★★ (11 AVALIAÇÕES NO GOOGLE)</span>
+            <span aria-hidden="true" class="text-zinc-600">·</span>
+            <span>TERÇA-FEIRA A SÁBADO: 08:00 ÀS 18:30</span>
+            <span aria-hidden="true" class="text-zinc-600">·</span>
+            <span>DOMINGO E SEGUNDA-FEIRA: FECHADO</span>
+            <span aria-hidden="true" class="text-zinc-600">·</span>
+            <span>ESPAÇO SEGURO &amp; ACOLHEDOR LGBTQ+</span>
+            <span aria-hidden="true" class="text-zinc-600">·</span>
+            <span>CARTÕES &amp; PAGAMENTO VIA NFC</span>
+            <span aria-hidden="true" class="text-zinc-600">·</span>
+          </div>
+          <div class="flex items-center gap-8 px-4" aria-hidden="true">
+            <span class="text-[#F59E0B]">✂️ BARBEARIA PRIME 💈</span>
+            <span class="text-zinc-600">·</span>
+            <span>5,0 ★★★★★ (11 AVALIAÇÕES NO GOOGLE)</span>
+            <span class="text-zinc-600">·</span>
+            <span>TERÇA-FEIRA A SÁBADO: 08:00 ÀS 18:30</span>
+            <span class="text-zinc-600">·</span>
+            <span>DOMINGO E SEGUNDA-FEIRA: FECHADO</span>
+            <span class="text-zinc-600">·</span>
+            <span>ESPAÇO SEGURO &amp; ACOLHEDOR LGBTQ+</span>
+            <span class="text-zinc-600">·</span>
+            <span>CARTÕES &amp; PAGAMENTO VIA NFC</span>
+            <span class="text-zinc-600">·</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VITRINE REAL: NOSSO ESPAÇO (FACHADA & INTERIOR) -->
+      <section class="mx-auto max-w-7xl px-4 pt-16 pb-8 sm:px-6 lg:px-8">
+        <div class="grid items-stretch gap-6 lg:grid-cols-12">
+          <div class="prime-glass flex flex-col justify-between overflow-hidden rounded-2xl lg:col-span-6">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-amber-500/15 bg-zinc-950">
+              <img
+                src="/assets/aistudio/image_c5f2c29c.png"
+                alt="Fachada oficial da Studio Prime Cabelos & Barbearia Prime com banner de valores e WhatsApp (19) 99262-9465"
+                referrerPolicy="no-referrer"
+                onerror="handlePrimeImageError(this)"
+                class="h-full w-full scale-[1.02] object-cover object-center"
+              />
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09090B]/75 via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6 sm:p-7">
+              <p class="text-xs font-semibold tracking-wider text-[#F59E0B]">Fachada Real · Studio Prime Cabelos</p>
+              <h2 class="mt-2 font-display text-2xl font-bold text-[#FAFAF9]">
+                Fácil de encontrar no Jardim Santa Clara do Lago 1
+              </h2>
+              <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+                Corte R$ 35,00 · Barba R$ 19,90 · Combo Cabelo + Barba R$ 50,00. Terça-feira a Sábado, das 08:00 às 18:30.
+              </p>
+            </div>
+          </div>
+
+          <div class="prime-glass flex flex-col justify-between overflow-hidden rounded-2xl lg:col-span-6">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-amber-500/15 bg-zinc-950">
+              <img
+                src="/assets/aistudio/Captura_de_tela_2026-12-13_183136_b1cc48fb.png"
+                alt="Interior da Barbearia Prime com cadeiras executivas pretas e espelho com moldura dourada"
+                referrerPolicy="no-referrer"
+                onerror="handlePrimeImageError(this)"
+                class="h-full w-full scale-[1.02] object-cover object-center"
+              />
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09090B]/75 via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6 sm:p-7">
+              <p class="text-xs font-semibold tracking-wider text-[#F59E0B]">Ambiente Real &amp; Acolhedor</p>
+              <h2 class="mt-2 font-display text-2xl font-bold text-[#FAFAF9]">
+                Conforto, higiene e atenção em cada detalhe
+              </h2>
+              <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+                Espaço climatizado, equipamentos higienizados e ambiente respeitoso que acolhe a comunidade LGBTQ+ com naturalidade.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. MENU DE SERVIÇOS INTERATIVO (MONTE SEU ATENDIMENTO) -->
+      <section id="servicos" class="py-16 sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold uppercase tracking-widest text-[#D97706]">Monte Seu Atendimento</p>
+              <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-[#FAFAF9] sm:text-4xl">
+                Menu de Serviços Prime
+              </h2>
+              <p class="mt-3 text-sm text-zinc-400 sm:text-base">
+                Selecione os procedimentos desejados. A gaveta de agendamento calcula seu tempo total na cadeira e monta sua ficha para o WhatsApp.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="openBookingDrawer()"
+              class="whitespace-nowrap shrink-0 rounded-xl border border-amber-500/35 bg-zinc-900/80 px-5 py-3 text-xs font-bold text-[#F59E0B] transition-colors hover:border-[#F59E0B] hover:bg-zinc-900"
+            >
+              Abrir Ficha de Agendamento (<span id="menu-selected-count" class="tabular-nums">0</span>)
+            </button>
+          </div>
+
+          <!-- Grid de 6 Serviços em Vidro Fosco Escuro -->
+          <div id="services-grid" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+        </div>
+      </section>
+
+      <!-- AVALIAÇÕES REAIS 5,0 NO GOOGLE -->
+      <section id="avaliacoes" class="border-t border-amber-500/15 bg-zinc-950/55 mx-auto max-w-full px-4 py-16 sm:px-6 lg:px-8 sm:py-24">
+        <div class="mx-auto max-w-7xl">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-[#D97706]">Prova Social Verificada</p>
+            <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-[#FAFAF9] sm:text-4xl">
+              5,0 ★★★★★ (11 avaliações no Google)
+            </h2>
+          </div>
+          <p class="text-sm text-zinc-400">
+            Jardim Santa Clara do Lago 1 · Nota máxima pelos clientes de Hortolândia
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <article class="prime-glass flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <p class="text-sm tracking-wide text-[#F59E0B]" aria-label="5 de 5 estrelas">★★★★★</p>
+              <p class="mt-4 text-sm leading-relaxed text-zinc-200">
+                “Um maravilhoso barbeiro. De uma dedicação, profissionalismo ao atender os clientes. Nota 10. Super recomendo!”
+              </p>
+            </div>
+            <div class="mt-6 border-t border-zinc-800 pt-4 text-xs text-zinc-400">
+              <p class="font-semibold text-[#FAFAF9]">Ana Carolline</p>
+              <p>5,0 ★★★★★ · Avaliação no Google</p>
+            </div>
+          </article>
+
+          <article class="prime-glass flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <p class="text-sm tracking-wide text-[#F59E0B]" aria-label="5 de 5 estrelas">★★★★★</p>
+              <p class="mt-4 text-sm leading-relaxed text-zinc-200">
+                “Ótimo atendimento, profissionais qualificados, satisfação garantida, sempre vou nessa barbearia, gosto muito.”
+              </p>
+            </div>
+            <div class="mt-6 border-t border-zinc-800 pt-4 text-xs text-zinc-400">
+              <p class="font-semibold text-[#FAFAF9]">Sérgio Mendes</p>
+              <p>5,0 ★★★★★ · Avaliação no Google</p>
+            </div>
+          </article>
+
+          <article class="prime-glass flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <p class="text-sm tracking-wide text-[#F59E0B]" aria-label="5 de 5 estrelas">★★★★★</p>
+              <p class="mt-4 text-sm leading-relaxed text-zinc-200">
+                “Excelente barbeiro, gostei do atendimento e do local, voltarei mais vezes.”
+              </p>
+            </div>
+            <div class="mt-6 border-t border-zinc-800 pt-4 text-xs text-zinc-400">
+              <p class="font-semibold text-[#FAFAF9]">Jeferson Carlos</p>
+              <p>5,0 ★★★★★ · Avaliação no Google</p>
+            </div>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <!-- COMODIDADES, ACESSIBILIDADE, INCLUSÃO & PAGAMENTOS -->
+      <section id="comodidades" class="border-t border-amber-500/15 bg-zinc-950/45 py-16">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-widest text-[#D97706]">Estrutura &amp; Facilidades</p>
+            <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-[#FAFAF9] sm:text-3xl">
+              Conforto, inclusão e praticidade no seu atendimento
+            </h2>
+          </div>
+
+          <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="prime-glass rounded-2xl p-6">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-500/30 bg-zinc-900 text-[#F59E0B]">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="12" cy="4.5" r="1.75"></circle>
+                  <path d="M12 8.5v5h4.5l2 5"></path>
+                  <path d="M9.5 11.5a5 5 0 1 0 5.5 7.5"></path>
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-[#FAFAF9]">Acessibilidade</h3>
+              <p class="mt-2 text-xs leading-relaxed text-zinc-400">
+                Entrada com acessibilidade para pessoas em cadeira de rodas.
+              </p>
+            </div>
+
+            <div class="prime-glass rounded-2xl p-6">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-500/30 bg-zinc-900 text-[#F59E0B]">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 21s-6.5-4.35-9-8.5C1.1 9.35 2.7 5.5 6.3 5.5c2 0 3.7 1.1 5.7 3.2 2-2.1 3.7-3.2 5.7-3.2 3.6 0 5.2 3.85 3.3 7-2.5 4.15-9 8.5-9 8.5z"></path>
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-[#FAFAF9]">Inclusão &amp; Ambiente</h3>
+              <p class="mt-2 text-xs leading-relaxed text-zinc-400">
+                Empresa que acolhe a comunidade LGBTQ+ · Espaço seguro para pessoas transgênero · Bom para ir com crianças.
+              </p>
+            </div>
+
+            <div class="prime-glass rounded-2xl p-6">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-500/30 bg-zinc-900 text-[#F59E0B]">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="M9 15V9h3a2 2 0 0 1 0 4H9"></path>
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-[#FAFAF9]">Comodidades</h3>
+              <p class="mt-2 text-xs leading-relaxed text-zinc-400">
+                Banheiro disponível para clientes · Estacionamento gratuito na rua em frente ao estúdio.
+              </p>
+            </div>
+
+            <div class="prime-glass rounded-2xl p-6">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-500/30 bg-zinc-900 text-[#F59E0B]">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                  <line x1="2" y1="10" x2="22" y2="10"></line>
+                  <line x1="6" y1="15" x2="10" y2="15"></line>
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-[#FAFAF9]">Formas de Pagamento</h3>
+              <p class="mt-2 text-xs leading-relaxed text-zinc-400">
+                Cartão de crédito, Cartão de débito e Pagamentos por dispositivo móvel via NFC (aproximação).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOCALIZAÇÃO & MAPA -->
+      <section id="localizacao" class="border-t border-amber-500/15 bg-zinc-950/70 py-16 sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="prime-glass overflow-hidden rounded-3xl p-6 sm:p-10">
+            <div class="grid items-stretch gap-8 lg:grid-cols-12">
+              <div class="flex flex-col justify-between lg:col-span-5">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-widest text-[#D97706]">Localização Oficial</p>
+                  <h2 class="mt-2 font-display text-3xl font-bold text-[#FAFAF9]">
+                    Visite a Barbearia Prime
+                  </h2>
+                  <p class="mt-2 text-sm text-zinc-400">
+                    Espaço acolhedor no Jardim Santa Clara do Lago 1, com atendimento pontual e dedicado.
+                  </p>
+
+                  <div class="mt-5 flex items-center gap-4 rounded-2xl border border-amber-500/20 bg-zinc-950/70 p-3">
+                    <div class="h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-amber-500/30 bg-zinc-900">
+                      <img
+                        src="/assets/aistudio/image_c5f2c29c.png"
+                        alt="Fachada da Studio Prime Cabelos & Barbearia Prime"
+                        onerror="handlePrimeImageError(this)"
+                        class="h-full w-full scale-[1.02] object-cover object-center"
+                      />
+                    </div>
+                    <div>
+                      <p class="text-xs font-semibold uppercase tracking-wider text-[#F59E0B]">Fachada Real</p>
+                      <p class="mt-0.5 font-display text-sm font-bold text-[#FAFAF9]">Studio Prime · Barbearia Prime</p>
+                      <p class="mt-0.5 text-xs text-zinc-400">@studioprimecabelos · Hortolândia</p>
+                    </div>
+                  </div>
+
+                  <div class="mt-6 space-y-4 border-t border-zinc-800 pt-6 text-sm">
+                    <div>
+                      <p class="text-xs font-semibold uppercase tracking-wider text-[#F59E0B]">Endereço Completo</p>
+                      <p class="mt-1 font-semibold text-[#FAFAF9]">
+                        R. Adamastor Pirschner, 170 - Jardim Santa Clara do Lago 1
+                      </p>
+                      <p class="text-xs text-zinc-400">Hortolândia - SP, 13186-371</p>
+                    </div>
+
+                    <div>
+                      <p class="text-xs font-semibold uppercase tracking-wider text-[#F59E0B]">Horário de Funcionamento</p>
+                      <p class="mt-1 font-semibold text-[#FAFAF9]">Terça-feira a Sábado: 08:00 às 18:30</p>
+                      <p class="text-xs text-zinc-400">Domingo e Segunda-feira: Fechado</p>
+                    </div>
+
+                    <div>
+                      <p class="text-xs font-semibold uppercase tracking-wider text-[#F59E0B]">WhatsApp Oficial</p>
+                      <p class="mt-1 font-semibold text-[#FAFAF9] tabular-nums">(19) 99262-9465</p>
+                    </div>
+
+                    <div>
+                      <p class="text-xs font-semibold uppercase tracking-wider text-[#F59E0B]">Atendimento</p>
+                      <p class="mt-1 text-xs leading-relaxed text-zinc-300">
+                        Necessário fazer agendamento · Também aceita atendimentos presenciais conforme disponibilidade.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=R.+Adamastor+Pirschner,+170+-+Jardim+Santa+Clara+do+Lago+1,+Hortolandia+-+SP,+13186-371"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-prime-gold flex-1 rounded-xl px-5 py-3.5 text-center text-xs font-bold"
+                  >
+                    Abrir no Google Maps ↗
+                  </a>
+                  <a
+                    href="https://wa.me/5519992629465"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="rounded-xl border border-amber-500/35 bg-zinc-900 px-5 py-3.5 text-center text-xs font-bold text-[#FAFAF9] transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
+                  >
+                    WhatsApp Direto
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex flex-col lg:col-span-7">
+                <div class="relative flex-1 min-h-[340px] overflow-hidden rounded-2xl border border-amber-500/25 bg-zinc-950">
+                  <iframe
+                    title="Mapa Barbearia Prime - R. Adamastor Pirschner, 170 - Jardim Santa Clara do Lago 1, Hortolândia - SP"
+                    src="https://maps.google.com/maps?q=R.+Adamastor+Pirschner,+170,+Jardim+Santa+Clara+do+Lago+1,+Hortolandia+-+SP,+13186-371&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="h-full min-h-[340px] w-full border-0 brightness-95 contrast-105"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ COMPLETO -->
+    <footer class="relative z-10 border-t border-zinc-900 bg-[#060608] py-10 text-xs text-zinc-400">
+      <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+        <div>
+          <p class="font-display text-sm font-bold tracking-wide text-[#FAFAF9]">
+            ✂️ BARBEARIA <span class="text-[#F59E0B]">PRIME</span> 💈
+          </p>
+          <p class="mt-1.5">
+            R. Adamastor Pirschner, 170 - Jardim Santa Clara do Lago 1, Hortolândia - SP, 13186-371
+          </p>
+          <p class="mt-1 text-zinc-400">
+            Terça-feira a Sábado: 08:00 às 18:30 · Domingo e Segunda-feira: Fechado
+          </p>
+          <p class="mt-1 text-zinc-500">
+            Empresa que acolhe a comunidade LGBTQ+ · Espaço seguro para pessoas transgênero · Bom para ir com crianças
+          </p>
+        </div>
+
+        <div class="flex flex-col items-start gap-2 sm:items-end">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=R.+Adamastor+Pirschner,+170+-+Jardim+Santa+Clara+do+Lago+1,+Hortolandia+-+SP,+13186-371"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-[#F59E0B] hover:underline"
+          >
+            Ver no Google Maps · 5,0 ★★★★★ (11 avaliações) ↗
+          </a>
+          <p>© <span id="footer-year"></span> ✂️ BARBEARIA PRIME 💈 · WhatsApp (19) 99262-9465</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 4. GAVETA LATERAL DE AGENDAMENTO INTELIGENTE (SLIDE-OVER DRAWER) -->
+    <div
+      id="drawer-backdrop"
+      onclick="closeBookingDrawer()"
+      class="drawer-backdrop fixed inset-0 z-50 bg-black/75 backdrop-blur-sm"
+      aria-hidden="true"
+    ></div>
+
+    <aside
+      id="booking-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      class="drawer-panel fixed inset-y-0 right-0 z-50 flex w-full max-w-md flex-col border-l border-amber-500/25 bg-[#0D0D10]/95 backdrop-blur-2xl shadow-2xl"
+    >
+      <!-- Cabeçalho da Gaveta -->
+      <div class="flex items-center justify-between border-b border-zinc-800 px-6 py-5">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-widest text-[#F59E0B]">Agendamento Inteligente</p>
+          <h2 id="drawer-title" class="mt-0.5 font-display text-xl font-bold text-[#FAFAF9]">
+            Sua Ficha Prime
+          </h2>
+        </div>
+        <button
+          type="button"
+          onclick="closeBookingDrawer()"
+          aria-label="Fechar gaveta de agendamento"
+          class="flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition-colors hover:border-amber-500/40 hover:text-white"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Conteúdo Rolável da Gaveta -->
+      <div class="flex-1 space-y-6 overflow-y-auto px-6 py-5">
+        <!-- Serviços Escolhidos -->
+        <div>
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-300">Serviços Selecionados</p>
+            <span id="drawer-duration-summary" class="tabular-nums text-xs font-semibold text-[#F59E0B]">0 min</span>
+          </div>
+          <div id="drawer-services-list" class="mt-3 space-y-2.5"></div>
+        </div>
+
+        <!-- Order Bumps Rápidos (1 clique) -->
+        <div class="border-t border-zinc-800 pt-5">
+          <p class="text-xs font-semibold uppercase tracking-wider text-zinc-300">Cuidado em Casa (1 clique)</p>
+          <div id="drawer-bumps-list" class="mt-3 space-y-2"></div>
+        </div>
+
+        <!-- Aviso de Agendamento & Horários -->
+        <div class="rounded-xl border border-amber-500/25 bg-zinc-900/75 px-3.5 py-3 text-[11px] leading-relaxed text-zinc-300">
+          <p class="font-semibold text-[#F59E0B]">Necessário fazer agendamento</p>
+          <p class="mt-0.5 text-zinc-400">
+            Também aceita atendimentos presenciais conforme disponibilidade. Terça a Sábado, 08:00 às 18:30 (Domingo e Segunda: Fechado).
+          </p>
+        </div>
+
+        <!-- Seletor de Dia da Semana -->
+        <div class="border-t border-zinc-800 pt-5">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-300">Dia da Semana (Ter a Sáb)</p>
+            <span id="drawer-selected-day-hint" class="text-[11px] font-medium text-[#F59E0B]"></span>
+          </div>
+          <div id="drawer-days-grid" class="mt-2.5 grid grid-cols-5 gap-1.5"></div>
+        </div>
+
+        <!-- Seletor de Horário Preferencial -->
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-zinc-300">Horário (08:00 às 18:30)</p>
+          <div id="drawer-times-grid" class="mt-2.5 grid grid-cols-4 gap-2"></div>
+        </div>
+
+        <!-- Nome do Cliente -->
+        <div class="border-t border-zinc-800 pt-5">
+          <label for="drawer-client-name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">
+            Seu Nome *
+          </label>
+          <input
+            id="drawer-client-name"
+            type="text"
+            placeholder="Digite seu nome completo"
+            class="mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-sm text-[#FAFAF9] placeholder-zinc-500 focus:border-[#F59E0B] focus:outline-none"
+          />
+          <p id="drawer-form-error" class="mt-2 hidden text-xs font-medium text-amber-400" role="alert"></p>
+        </div>
+      </div>
+
+      <!-- Rodapé Fixo da Gaveta com Total & Envio para WhatsApp -->
+      <div class="border-t border-zinc-800 bg-zinc-950/95 px-6 py-5">
+        <div class="mb-4 flex items-center justify-between text-xs text-zinc-400">
+          <span>Tempo total estimado na cadeira</span>
+          <span id="drawer-total-duration" class="tabular-nums font-bold text-[#FAFAF9]">0 min</span>
+        </div>
+        <div class="mb-4 flex items-center justify-between">
+          <span class="text-sm font-semibold text-zinc-200">Valor Total Estimado</span>
+          <span id="drawer-total-price" class="tabular-nums text-xl font-extrabold text-[#F59E0B]">R$ 0,00</span>
+        </div>
+
+        <a
+          id="drawer-whatsapp-btn"
+          href="https://wa.me/5519992629465"
+          target="_blank"
+          rel="noopener noreferrer"
+          onclick="return handleBookingConfirm(event);"
+          class="btn-prime-gold flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold"
+        >
+          Confirmar Horário no WhatsApp
+        </a>
+      </div>
+    </aside>
+
+    <!-- TOAST DE FEEDBACK -->
+    <div
+      id="prime-toast"
+      class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2 translate-y-6 rounded-xl border border-amber-500/40 bg-zinc-900/95 px-5 py-3 text-xs font-semibold text-[#FAFAF9] opacity-0 shadow-2xl backdrop-blur-lg transition-all duration-200"
+    ></div>
+
+    <script>
+      // ==========================================================
+      // CATÁLOGO DE SERVIÇOS & ORDER BUMPS BARBEARIA PRIME
+      // ==========================================================
+      const PRIME_WHATSAPP_NUMBER = '5519992629465';
+
+      const PRIME_SERVICES = [
+        {
+          id: 'corte-prime',
+          name: 'Corte Masculino Prime',
+          duration: 45,
+          durationLabel: '45 min',
+          price: 35,
+          image: '/assets/aistudio/Captura_de_tela_2026-12-13_183106_df9f9282.png',
+          imageAlt: 'Corte degradê navalhado limpo feito na Barbearia Prime',
+          desc: 'Degradê, Social ou Tesoura com lavagem, consultoria de estilo e finalização.',
+        },
+        {
+          id: 'barba-terapia',
+          name: 'Barba Terapia Completa',
+          duration: 35,
+          durationLabel: '35 min',
+          price: 19.9,
+          image: '/assets/aistudio/Captura_de_tela_2026-12-13_183123_716bfea2.png',
+          imageAlt: 'Ritual de Barba Terapia com toalha quente na Barbearia Prime',
+          desc: 'Toalha quente, vapor de ozônio, massagem facial, navalha e óleo hidratante.',
+        },
+        {
+          id: 'combo-prime',
+          name: 'Combo Cabelo + Barba Prime',
+          duration: 75,
+          durationLabel: '1h15',
+          price: 50,
+          image: '/assets/aistudio/Captura_de_tela_2026-12-13_183136_b1cc48fb.png',
+          imageAlt: 'Espaço da Barbearia Prime pronto para o Combo Cabelo e Barba',
+          desc: 'Cabelo + Barba Terapia juntos por um valor especial na mesma sessão.',
+        },
+        {
+          id: 'sobrancelha',
+          name: 'Sobrancelha na Navalha ou Pinça',
+          duration: 15,
+          durationLabel: '15 min',
+          price: 20,
+          image: '/assets/aistudio/Captura_de_tela_2026-12-13_183053_81180d59.png',
+          imageAlt: 'Acabamento limpo de sobrancelha masculina na navalha',
+          desc: 'Acabamento natural e simétrico preservando a expressão masculina.',
+        },
+        {
+          id: 'pezinho-hidratacao',
+          name: 'Corte Infantil / Pezinho + Hidratação',
+          duration: 25,
+          durationLabel: '25 min',
+          price: 35,
+          image: '/assets/aistudio/Captura_de_tela_2026-12-13_183113_85c9d870.png',
+          imageAlt: 'Corte degradê de precisão com capa Studio Prime',
+          desc: 'Corte infantil ou manutenção de contorno na navalha com cuidado especial.',
+        },
+        {
+          id: 'platinado-visagismo',
+          name: 'Luzes / Platinado ou Freestyle',
+          duration: 90,
+          durationLabel: '1h30',
+          price: 135,
+          image: '/assets/aistudio/Captura_de_tela_2026-12-13_183100_7db48b54.png',
+          imageAlt: 'Luzes no topo com desenho freestyle na nuca na navalha',
+          desc: 'Luzes, platinado, visagismo ou desenho freestyle exclusivo na nuca.',
+        },
+      ];
+
+      const PRIME_ORDER_BUMPS = [
+        {
+          id: 'pomada-matte',
+          label: 'Adicionar Pomada Modeladora Efeito Matte (+R$ 35)',
+          shortName: 'Pomada Modeladora Efeito Matte',
+          price: 35,
+        },
+        {
+          id: 'oleo-barba',
+          label: 'Óleo Hidratante para Barba (+R$ 29)',
+          shortName: 'Óleo Hidratante para Barba',
+          price: 29,
+        },
+      ];
+
+      const PRIME_WEEKDAYS = [
+        { key: 'Terça', short: 'Ter', jsDay: 2 },
+        { key: 'Quarta', short: 'Qua', jsDay: 3 },
+        { key: 'Quinta', short: 'Qui', jsDay: 4 },
+        { key: 'Sexta', short: 'Sex', jsDay: 5 },
+        { key: 'Sábado', short: 'Sáb', jsDay: 6 },
+      ];
+
+      const PRIME_TIME_SLOTS = ['08:00', '09:30', '11:00', '13:30', '15:00', '16:30', '18:00'];
+
+      const bookingState = {
+        selectedServiceIds: new Set(['corte-prime']),
+        selectedBumpIds: new Set(),
+        selectedDay: 'Sábado',
+        selectedTime: '09:30',
+      };
+
+      function formatBRL(value) {
+        return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+      }
+
+      function formatDuration(minutes) {
+        if (minutes <= 0) return '0 min';
+        const hrs = Math.floor(minutes / 60);
+        const mins = minutes % 60;
+        if (hrs === 0) return `${mins} min`;
+        if (mins === 0) return `${hrs}h`;
+        return `${hrs}h ${mins} min`;
+      }
+
+      function getNextWeekdayDateText(targetJsDay) {
+        const now = new Date();
+        const today = now.getDay();
+        let diff = (targetJsDay - today + 7) % 7;
+        if (diff === 0 && now.getHours() >= 19) diff = 7;
+        const target = new Date(now);
+        target.setDate(now.getDate() + diff);
+        const dd = String(target.getDate()).padStart(2, '0');
+        const mm = String(target.getMonth() + 1).padStart(2, '0');
+        return diff === 0 ? `Hoje (${dd}/${mm})` : `${dd}/${mm}`;
+      }
+
+      function showPrimeToast(message) {
+        const toast = document.getElementById('prime-toast');
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.remove('opacity-0', 'translate-y-6');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(window.__primeToastTimer);
+        window.__primeToastTimer = setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-6');
+          toast.classList.remove('opacity-100', 'translate-y-0');
+        }, 2400);
+      }
+
+      function openBookingDrawer() {
+        const backdrop = document.getElementById('drawer-backdrop');
+        const panel = document.getElementById('booking-drawer');
+        if (backdrop && panel) {
+          backdrop.classList.add('open');
+          panel.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeBookingDrawer() {
+        const backdrop = document.getElementById('drawer-backdrop');
+        const panel = document.getElementById('booking-drawer');
+        if (backdrop && panel) {
+          backdrop.classList.remove('open');
+          panel.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      }
+
+      function toggleServiceSelection(serviceId, shouldOpenDrawer = true) {
+        if (bookingState.selectedServiceIds.has(serviceId)) {
+          bookingState.selectedServiceIds.delete(serviceId);
+          renderAllBookingUI();
+          showPrimeToast('Serviço removido da sua ficha.');
+        } else {
+          bookingState.selectedServiceIds.add(serviceId);
+          renderAllBookingUI();
+          if (shouldOpenDrawer) {
+            openBookingDrawer();
+          }
+        }
+      }
+
+      function toggleOrderBump(bumpId) {
+        if (bookingState.selectedBumpIds.has(bumpId)) {
+          bookingState.selectedBumpIds.delete(bumpId);
+        } else {
+          bookingState.selectedBumpIds.add(bumpId);
+        }
+        renderAllBookingUI();
+      }
+
+      function selectWeekday(dayKey) {
+        bookingState.selectedDay = dayKey;
+        renderAllBookingUI();
+      }
+
+      function selectTimeSlot(slot) {
+        bookingState.selectedTime = slot;
+        renderAllBookingUI();
+      }
+
+      function renderServicesGrid() {
+        const grid = document.getElementById('services-grid');
+        if (!grid) return;
+
+        grid.innerHTML = PRIME_SERVICES.map((service, index) => {
+          const isSelected = bookingState.selectedServiceIds.has(service.id);
+          const numberLabel = String(index + 1).padStart(2, '0');
+          return `
+            <article class="prime-glass prime-glass-card group flex flex-col justify-between overflow-hidden rounded-2xl ${
+              isSelected ? 'border-amber-500/60 bg-zinc-900/85' : ''
+            }">
+              <div>
+                <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-amber-500/15 bg-zinc-950">
+                  <img
+                    src="${service.image}"
+                    alt="${service.imageAlt}"
+                    referrerPolicy="no-referrer"
+                    onerror="handlePrimeImageError(this)"
+                    class="h-full w-full scale-[1.03] object-cover object-center transition-transform duration-500 group-hover:scale-[1.06]"
+                  />
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09090B]/75 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 pb-0">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-semibold text-[#F59E0B]">${numberLabel} · ${service.durationLabel}</span>
+                    <span class="tabular-nums text-base font-extrabold text-[#FAFAF9]">${formatBRL(service.price)}</span>
+                  </div>
+                  <h3 class="mt-3 font-display text-xl font-bold text-[#FAFAF9]">${service.name}</h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">${service.desc}</p>
+                </div>
+              </div>
+              <div class="p-6 pt-5">
+                <button
+                  type="button"
+                  onclick="toggleServiceSelection('${service.id}', true)"
+                  aria-pressed="${isSelected}"
+                  class="w-full whitespace-nowrap shrink-0 rounded-xl px-4 py-3 text-xs font-bold transition-colors ${
+                    isSelected
+                      ? 'btn-prime-gold'
+                      : 'border border-amber-500/35 bg-zinc-950/70 text-[#FAFAF9] hover:border-[#F59E0B] hover:text-[#F59E0B]'
+                  }"
+                >
+                  ${isSelected ? '✓ Selecionado · Ver Ficha' : '+ Selecionar Serviço'}
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function getBookingTotals() {
+        const selectedServices = PRIME_SERVICES.filter((s) => bookingState.selectedServiceIds.has(s.id));
+        const selectedBumps = PRIME_ORDER_BUMPS.filter((b) => bookingState.selectedBumpIds.has(b.id));
+        const totalMinutes = selectedServices.reduce((sum, s) => sum + s.duration, 0);
+        const totalPrice =
+          selectedServices.reduce((sum, s) => sum + s.price, 0) +
+          selectedBumps.reduce((sum, b) => sum + b.price, 0);
+
+        return { selectedServices, selectedBumps, totalMinutes, totalPrice };
+      }
+
+      function buildWhatsAppMessageURL() {
+        const { selectedServices, selectedBumps, totalMinutes, totalPrice } = getBookingTotals();
+        const clientName = (document.getElementById('drawer-client-name')?.value || '').trim();
+        const dayObj = PRIME_WEEKDAYS.find((d) => d.key === bookingState.selectedDay) || PRIME_WEEKDAYS[0];
+        const dateHint = getNextWeekdayDateText(dayObj.jsDay);
+
+        const lines = [
+          'Olá *Barbearia Prime*! Gostaria de agendar meu horário:',
+          '',
+          `*Cliente:* ${clientName || 'A confirmar'}`,
+          `*Dia:* ${bookingState.selectedDay} (${dateHint})`,
+          `*Horário preferencial:* ${bookingState.selectedTime}`,
+          '',
+          '*Serviços escolhidos:*',
+          ...selectedServices.map((s) => `• ${s.name} (${s.durationLabel} - ${formatBRL(s.price)})`),
+        ];
+
+        if (selectedBumps.length > 0) {
+          lines.push('', '*Produtos adicionados:*');
+          selectedBumps.forEach((b) => lines.push(`• ${b.shortName} (+${formatBRL(b.price)})`));
+        }
+
+        lines.push(
+          '',
+          `*Tempo estimado na cadeira:* ${formatDuration(totalMinutes)}`,
+          `*Total estimado:* ${formatBRL(totalPrice)}`,
+          '',
+          '_R. Adamastor Pirschner, 170 - Jardim Santa Clara do Lago 1, Hortolândia - SP_'
+        );
+
+        return `https://wa.me/${PRIME_WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      }
+
+      function renderDrawerContents() {
+        const { selectedServices, totalMinutes, totalPrice } = getBookingTotals();
+
+        const countHeader = document.getElementById('header-selected-count');
+        const countMenu = document.getElementById('menu-selected-count');
+        if (countHeader) countHeader.textContent = String(selectedServices.length);
+        if (countMenu) countMenu.textContent = String(selectedServices.length);
+
+        const listEl = document.getElementById('drawer-services-list');
+        if (listEl) {
+          if (selectedServices.length === 0) {
+            listEl.innerHTML =
+              '<p class="rounded-xl border border-dashed border-zinc-700 bg-zinc-950/60 p-4 text-xs text-zinc-400">Nenhum serviço marcado ainda. Selecione um ou mais serviços no menu para calcular o tempo e valor.</p>';
+          } else {
+            listEl.innerHTML = selectedServices
+              .map(
+                (s) => `
+                <div class="flex items-center justify-between gap-3 rounded-xl border border-amber-500/20 bg-zinc-900/75 px-3.5 py-3">
+                  <div>
+                    <p class="text-xs font-bold text-[#FAFAF9]">${s.name}</p>
+                    <p class="mt-0.5 text-[11px] text-zinc-400 tabular-nums">${s.durationLabel} · ${formatBRL(s.price)}</p>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="toggleServiceSelection('${s.id}', false)"
+                    class="shrink-0 rounded-lg border border-zinc-700 px-2.5 py-1 text-[11px] font-semibold text-zinc-300 transition-colors hover:border-amber-500/40 hover:text-[#F59E0B]"
+                  >
+                    Remover
+                  </button>
+                </div>
+              `
+              )
+              .join('');
+          }
+        }
+
+        const bumpsEl = document.getElementById('drawer-bumps-list');
+        if (bumpsEl) {
+          bumpsEl.innerHTML = PRIME_ORDER_BUMPS.map((b) => {
+            const active = bookingState.selectedBumpIds.has(b.id);
+            return `
+              <button
+                type="button"
+                onclick="toggleOrderBump('${b.id}')"
+                aria-pressed="${active}"
+                class="flex w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-3 text-left text-xs transition-colors ${
+                  active
+                    ? 'border-[#F59E0B] bg-[#D97706]/15 text-[#FAFAF9]'
+                    : 'border-zinc-800 bg-zinc-900/60 text-zinc-300 hover:border-amber-500/40'
+                }"
+              >
+                <span class="font-medium">${b.label}</span>
+                <span class="shrink-0 font-bold text-[#F59E0B]">${active ? '✓ Adicionado' : '+ Adicionar'}</span>
+              </button>
+            `;
+          }).join('');
+        }
+
+        const daysEl = document.getElementById('drawer-days-grid');
+        if (daysEl) {
+          daysEl.innerHTML = PRIME_WEEKDAYS.map((d) => {
+            const active = bookingState.selectedDay === d.key;
+            return `
+              <button
+                type="button"
+                onclick="selectWeekday('${d.key}')"
+                class="whitespace-nowrap rounded-lg border py-2.5 text-center text-xs font-bold transition-colors ${
+                  active
+                    ? 'border-[#F59E0B] bg-[#D97706] text-[#09090B]'
+                    : 'border-zinc-800 bg-zinc-900/70 text-zinc-300 hover:border-amber-500/40'
+                }"
+              >
+                ${d.short}
+              </button>
+            `;
+          }).join('');
+        }
+
+        const dayObj = PRIME_WEEKDAYS.find((d) => d.key === bookingState.selectedDay) || PRIME_WEEKDAYS[0];
+        const dayHintEl = document.getElementById('drawer-selected-day-hint');
+        if (dayHintEl) dayHintEl.textContent = `${dayObj.key} · ${getNextWeekdayDateText(dayObj.jsDay)}`;
+
+        const timesEl = document.getElementById('drawer-times-grid');
+        if (timesEl) {
+          timesEl.innerHTML = PRIME_TIME_SLOTS.map((slot) => {
+            const active = bookingState.selectedTime === slot;
+            return `
+              <button
+                type="button"
+                onclick="selectTimeSlot('${slot}')"
+                class="tabular-nums whitespace-nowrap rounded-lg border py-2 text-center text-xs font-bold transition-colors ${
+                  active
+                    ? 'border-[#F59E0B] bg-[#D97706] text-[#09090B]'
+                    : 'border-zinc-800 bg-zinc-900/70 text-zinc-300 hover:border-amber-500/40'
+                }"
+              >
+                ${slot}
+              </button>
+            `;
+          }).join('');
+        }
+
+        const durationSummaryEl = document.getElementById('drawer-duration-summary');
+        const totalDurationEl = document.getElementById('drawer-total-duration');
+        const totalPriceEl = document.getElementById('drawer-total-price');
+        const formattedDur = formatDuration(totalMinutes);
+        if (durationSummaryEl) durationSummaryEl.textContent = formattedDur;
+        if (totalDurationEl) totalDurationEl.textContent = formattedDur;
+        if (totalPriceEl) totalPriceEl.textContent = formatBRL(totalPrice);
+
+        const waBtn = document.getElementById('drawer-whatsapp-btn');
+        if (waBtn) waBtn.href = buildWhatsAppMessageURL();
+      }
+
+      function renderAllBookingUI() {
+        renderServicesGrid();
+        renderDrawerContents();
+      }
+
+      function handleBookingConfirm(event) {
+        const { selectedServices } = getBookingTotals();
+        const nameInput = document.getElementById('drawer-client-name');
+        const errEl = document.getElementById('drawer-form-error');
+        const clientName = (nameInput?.value || '').trim();
+
+        if (selectedServices.length === 0) {
+          event.preventDefault();
+          if (errEl) {
+            errEl.textContent = 'Selecione pelo menos um serviço antes de enviar sua ficha.';
+            errEl.classList.remove('hidden');
+          }
+          return false;
+        }
+
+        if (!clientName) {
+          event.preventDefault();
+          if (errEl) {
+            errEl.textContent = 'Por favor, informe seu nome para identificarmos sua reserva.';
+            errEl.classList.remove('hidden');
+          }
+          nameInput?.focus();
+          return false;
+        }
+
+        if (errEl) errEl.classList.add('hidden');
+        const waBtn = document.getElementById('drawer-whatsapp-btn');
+        if (waBtn) waBtn.href = buildWhatsAppMessageURL();
+        showPrimeToast('Abrindo sua ficha pronta no WhatsApp da Barbearia Prime.');
+        return true;
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const yearEl = document.getElementById('footer-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+        const nameInput = document.getElementById('drawer-client-name');
+        if (nameInput) {
+          nameInput.addEventListener('input', () => {
+            const errEl = document.getElementById('drawer-form-error');
+            if (errEl && nameInput.value.trim()) errEl.classList.add('hidden');
+            const waBtn = document.getElementById('drawer-whatsapp-btn');
+            if (waBtn) waBtn.href = buildWhatsAppMessageURL();
+          });
+        }
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') closeBookingDrawer();
+        });
+
+        renderAllBookingUI();
+
+        // Preloader de 1.2s suave
+        const preloader = document.getElementById('prime-preloader');
+        const bar = document.getElementById('prime-preloader-bar');
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (preloader && !prefersReducedMotion) {
+          requestAnimationFrame(() => {
+            if (bar) {
+              bar.style.transition = 'transform 1.05s cubic-bezier(0.16, 1, 0.3, 1)';
+              bar.style.transform = 'scaleX(1)';
+            }
+          });
+          setTimeout(() => {
+            preloader.style.opacity = '0';
+            setTimeout(() => {
+              preloader.style.display = 'none';
+            }, 420);
+          }, 1150);
+        } else if (preloader) {
+          preloader.style.display = 'none';
+        }
+      });
+
+      // Header scroll shadow
+      window.addEventListener(
+        'scroll',
+        () => {
+          const header = document.getElementById('top-header');
+          if (!header) return;
+          if (window.scrollY > 30) {
+            header.classList.add('header-scrolled');
+          } else {
+            header.classList.remove('header-scrolled');
+          }
+        },
+        { passive: true }
+      );
+    </script>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script>
+      window.addEventListener('load', () => {
+        if (typeof gsap === 'undefined' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          return;
+        }
+        if (typeof ScrollTrigger !== 'undefined') {
+          gsap.registerPlugin(ScrollTrigger);
+        }
+
+        gsap.from('.hero-stagger', {
+          y: 22,
+          opacity: 0,
+          duration: 0.75,
+          delay: 0.9,
+          stagger: 0.1,
+          ease: 'power3.out',
+        });
+
+        const heroBg = document.getElementById('hero-prime-bg');
+        if (heroBg && typeof ScrollTrigger !== 'undefined') {
+          gsap.to(heroBg, {
+            yPercent: 12,
+            scale: 1.08,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: '#hero',
+              start: 'top top',
+              end: 'bottom top',
+              scrub: true,
+            },
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
